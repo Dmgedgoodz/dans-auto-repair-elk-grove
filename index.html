@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  ==================================================================
+  HOURS CONFIG — edit the hours here, in ONE place.
+  The visible Hours table and the search-engine data below are both
+  built from this list. Weekdays are still pending confirmation.
+  Saturday and Sunday: Closed (confirmed by the owner).
+  ==================================================================
+-->
+<script>
+  window.HOURS = [
+    { day: "Monday",    text: "8:30 AM – 5:30 PM", schema: "Mo 08:30-17:30" },
+    { day: "Tuesday",   text: "8:30 AM – 5:30 PM", schema: "Tu 08:30-17:30" },
+    { day: "Wednesday", text: "8:30 AM – 5:30 PM", schema: "We 08:30-17:30" },
+    { day: "Thursday",  text: "8:30 AM – 5:30 PM", schema: "Th 08:30-17:30" },
+    { day: "Friday",    text: "8:30 AM – 5:30 PM", schema: "Fr 08:30-17:30" },
+    { day: "Saturday",  text: "Closed",             schema: null },
+    { day: "Sunday",    text: "Closed",             schema: null }
+  ];
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dan's Auto Repair of Elk Grove | 9157 Union Park Way, Elk Grove, CA</title>
+<meta name="description" content="Dan's Auto Repair of Elk Grove, 9157 Union Park Way, Elk Grove, CA 95624. Call or text (916) 686-9009 to schedule service or request an estimate.">
+<meta name="theme-color" content="#12171f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<!-- Open Graph / social sharing. After deploying, replace the two relative
+     image/url values with the full https:// address of the live site. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dan's Auto Repair of Elk Grove">
+<meta property="og:description" content="Auto repair on Union Park Way, Elk Grove. Call or text (916) 686-9009 to request service or get an estimate.">
+<meta property="og:image" content="assets/shop-exterior.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Structured data: AutoRepair (a LocalBusiness). Hours are filled from the HOURS CONFIG above. -->
+<script type="application/ld+json" id="ldjson">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Dan's Auto Repair of Elk Grove",
+  "telephone": "+1-916-686-9009",
+  "image": "assets/shop-exterior.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "9157 Union Park Way",
+    "addressLocality": "Elk Grove",
+    "addressRegion": "CA",
+    "postalCode": "95624",
+    "addressCountry": "US"
+  },
+  "openingHours": ["Mo 08:30-17:30", "Tu 08:30-17:30", "We 08:30-17:30", "Th 08:30-17:30", "Fr 08:30-17:30"]
+}
+</script>
+
+<style>
+  :root{
+    --navy:#12171f; --red:#c8292f; --ink:#1b1f26; --muted:#5b6472; --line:#dde1e7; --bg:#f4f5f7;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  header{background:var(--navy);color:#fff}
+  .hd{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;letter-spacing:.02em;text-decoration:none}
+  .mark{width:40px;height:40px;border-radius:8px;background:var(--red);display:flex;align-items:center;justify-content:center;
+    font-weight:900;font-size:18px;transform:skew(-8deg)}
+  nav a{color:#cfd5de;text-decoration:none;margin-left:18px;font-size:14px}
+  .hd .call{background:var(--red);color:#fff;padding:9px 14px;border-radius:6px;text-decoration:none;font-weight:700;font-size:14px;margin-left:18px}
+
+  .hero{background:linear-gradient(110deg,rgba(18,23,31,.96) 0%,rgba(18,23,31,.9) 55%,rgba(28,36,48,.75) 100%),
+      repeating-linear-gradient(45deg,#2a3340 0 12px,#232b37 12px 24px);
+    color:#fff;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;padding-top:56px;padding-bottom:64px;align-items:center}
+  .eyebrow{display:inline-block;background:rgba(200,41,47,.18);border:1px solid rgba(200,41,47,.6);color:#ff9a9e;
+    font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:20px;margin-bottom:16px}
+  h1{font-size:48px;line-height:1.05;margin:0 0 14px;font-weight:900;letter-spacing:-.01em;text-transform:uppercase}
+  h1 em{font-style:normal;color:#ff4a50}
+  .lead{font-size:18px;color:#d5dbe4;margin:0 0 22px;max-width:560px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:6px;font-weight:800;text-decoration:none;font-size:16px}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-out{border:2px solid #fff;color:#fff}
+  .hero-photo{margin:0;border-radius:10px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+  .hero-photo img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover}
+
+  section{padding:56px 0}
+  .alt{background:var(--bg)}
+  h2{font-size:30px;margin:0 0 8px;font-weight:900;text-transform:uppercase;letter-spacing:.01em}
+  h2:after{content:"";display:block;width:56px;height:4px;background:var(--red);margin-top:10px}
+  .sub{color:var(--muted);margin:0 0 28px}
+  .tag{display:inline-block;font-size:12px;font-weight:700;color:#3b4250;background:#e9ecf1;border:1px solid #cfd5de;border-radius:4px;padding:2px 8px;vertical-align:middle;text-transform:none;letter-spacing:0}
+
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);border-radius:8px;padding:22px}
+  .card h3{margin:0 0 6px;font-size:19px}
+  .card ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px}
+  .ico{width:40px;height:40px;border-radius:6px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .ico svg{width:22px;height:22px}
+
+  .photo-single{margin:0;max-width:760px}
+  .photo-single img{width:100%;display:block;border-radius:8px}
+
+  .two{display:grid;grid-template-columns:1fr 1.2fr;gap:32px;align-items:start}
+  table.hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .hours td{padding:11px 16px;border-bottom:1px solid var(--line);font-size:15px}
+  .hours tr:last-child td{border-bottom:none}
+  .hours td:last-child{text-align:right;font-weight:700}
+  .addr{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin-bottom:14px}
+  .addr strong{display:block;font-size:17px}
+  .dir{display:inline-block;margin-top:4px;color:var(--red);font-weight:700;text-decoration:none}
+
+  .est{background:var(--navy);color:#fff}
+  .est h2:after{background:#ff4a50}
+  .est .sub{color:#cfd5de}
+  .est .quick{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+  .est .quick .btn-out{border-color:#fff}
+  .form{background:#fff;color:var(--ink);border-radius:10px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .form label{font-size:13px;font-weight:700;display:block;margin-bottom:5px;color:#333b47}
+  .form input,.form textarea{width:100%;border:1px solid #c7ccd4;border-radius:6px;padding:11px 12px;font-size:16px;font-family:inherit;background:#fafbfc}
+  .full{grid-column:1/-1}
+  .submit{grid-column:1/-1;background:var(--red);color:#fff;border:none;border-radius:6px;padding:14px;font-size:16px;font-weight:800;cursor:pointer}
+  .note{grid-column:1/-1;font-size:13px;color:#5b6472;text-align:center;margin:0}
+  .fallback{grid-column:1/-1;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .fallback a{padding:10px 16px;border-radius:6px;font-weight:800;text-decoration:none;font-size:15px;border:2px solid var(--navy);color:var(--navy)}
+
+  footer{background:#0b0e13;color:#a9b1bd;font-size:14px;padding:28px 0}
+  footer .fwrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer strong{color:#fff}
+  footer a{text-decoration:none}
+
+  .mobile-bar{display:none}
+
+  @media (max-width:800px){
+    nav{display:none}
+    .hd .call{display:none}
+    .hero .wrap{grid-template-columns:1fr;padding-top:36px;padding-bottom:40px;gap:26px}
+    h1{font-size:36px}
+    .lead{font-size:16px}
+    .btn{flex:1 1 100%}
+    .grid3,.two,.form{grid-template-columns:1fr}
+    section{padding:40px 0}
+    h2{font-size:25px}
+    body{padding-bottom:66px}
+    .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;background:#fff;border-top:1px solid var(--line);
+      padding:8px 10px;gap:8px;box-shadow:0 -4px 14px rgba(0,0,0,.08)}
+    .mobile-bar a{flex:1;text-align:center;padding:12px 6px;border-radius:6px;font-weight:800;text-decoration:none;font-size:15px}
+    .mobile-bar .c{background:var(--navy);color:#fff}
+    .mobile-bar .e{background:var(--red);color:#fff}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top"><span class="mark">DA</span> DAN'S AUTO REPAIR</a>
+    <nav>
+      <a href="#services">Services</a><a href="#photos">Photos</a><a href="#hours">Hours &amp; Location</a>
+      <a class="call" href="tel:+19166869009">Call (916) 686-9009</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Auto Repair · Elk Grove, CA</div>
+      <h1>Dan's<br><em>Auto Repair</em></h1>
+      <p class="lead">Auto repair on Union Park Way, Elk Grove. Call or text the shop, or send a request to schedule service or get an estimate.</p>
+      <div class="btns">
+        <a class="btn btn-red" href="#estimate">Request Service / Get an Estimate</a>
+        <a class="btn btn-out" href="tel:+19166869009">&#9742; Tap to Call (916) 686-9009</a>
+      </div>
+    </div>
+    <figure class="hero-photo"><img src="assets/shop-exterior.jpg" alt="Dan's Auto Repair building at 9157 Union Park Way, Elk Grove" width="1000" height="562"></figure>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Services <span class="tag">Common services</span></h2>
+    <p class="sub">Services listed on the shop's public Birdeye profile.</p>
+    <div class="grid3">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3>Brakes, Clutch &amp; Axles</h3>
+        <ul><li>Brakes</li><li>Clutch &amp; axles</li></ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></div>
+        <h3>Maintenance</h3>
+        <ul><li>Oil changes</li><li>Factory scheduled maintenance</li><li>Tune-ups</li><li>Fuel injection</li></ul>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13l2-5h14l2 5v5h-2a2 2 0 1 1-4 0H9a2 2 0 1 1-4 0H3z"/></svg></div>
+        <h3>Diagnostics &amp; Systems</h3>
+        <ul><li>Computer diagnostics</li><li>Electrical</li><li>Transmissions</li><li>A/C &amp; heating</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="photos" class="alt">
+  <div class="wrap">
+    <h2>Our Shop</h2>
+    <p class="sub">9157 Union Park Way, Elk Grove, CA 95624</p>
+    <figure class="photo-single"><img src="assets/shop-exterior.jpg" alt="Exterior of Dan's Auto Repair at 9157 Union Park Way" width="1000" height="562" loading="lazy"></figure>
+  </div>
+</section>
+
+<section id="hours">
+  <div class="wrap two">
+    <div>
+      <h2>Hours</h2>
+      <table class="hours"><tbody id="hours-body">
+        <!-- Fallback if JavaScript is off; replaced from HOURS CONFIG above -->
+        <tr><td>Monday</td><td>8:30 AM – 5:30 PM</td></tr>
+        <tr><td>Tuesday</td><td>8:30 AM – 5:30 PM</td></tr>
+        <tr><td>Wednesday</td><td>8:30 AM – 5:30 PM</td></tr>
+        <tr><td>Thursday</td><td>8:30 AM – 5:30 PM</td></tr>
+        <tr><td>Friday</td><td>8:30 AM – 5:30 PM</td></tr>
+        <tr><td>Saturday</td><td>Closed</td></tr>
+        <tr><td>Sunday</td><td>Closed</td></tr>
+      </tbody></table>
+    </div>
+    <div>
+      <h2>Location</h2>
+      <div class="addr">
+        <strong>Dan's Auto Repair of Elk Grove</strong>
+        9157 Union Park Way<br>Elk Grove, CA 95624<br>
+        <a href="tel:+19166869009" style="color:var(--red);font-weight:800;text-decoration:none">(916) 686-9009</a><br>
+        <a class="dir" href="https://www.google.com/maps/search/?api=1&amp;query=Dan%27s+Auto+Repair+9157+Union+Park+Way+Elk+Grove+CA+95624" target="_blank" rel="noopener">Get directions on Google Maps &#8599;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="estimate" class="est">
+  <div class="wrap two">
+    <div>
+      <h2>Request Service / Get an Estimate</h2>
+      <p class="sub">Fill in the form and tap send. It opens a text message to the shop with your details filled in, and you press send in your messaging app.</p>
+      <div class="quick">
+        <a class="btn btn-red" href="tel:+19166869009">&#9742; Call (916) 686-9009</a>
+        <a class="btn btn-out" href="sms:+19166869009">&#128172; Text (916) 686-9009</a>
+      </div>
+    </div>
+    <form class="form" id="request-form">
+      <div><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+      <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="full"><label for="f-vehicle">Vehicle (year, make, model)</label><input id="f-vehicle" name="vehicle" type="text" placeholder="e.g. 2018 Honda Civic"></div>
+      <div class="full"><label for="f-message">Message</label><textarea id="f-message" name="message" rows="3" placeholder="What does your car need?"></textarea></div>
+      <button class="submit" type="submit">Send Request by Text</button>
+      <div class="fallback">
+        <a href="tel:+19166869009">&#9742; Call now: (916) 686-9009</a>
+      </div>
+      <p class="note">On a computer, the text may not open. Call the shop instead.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fwrap">
+    <div><strong>Dan's Auto Repair of Elk Grove</strong><br>9157 Union Park Way, Elk Grove, CA 95624<br><a href="tel:+19166869009">(916) 686-9009</a></div>
+    <div>&copy; <span id="yr">2026</span> Dan's Auto Repair of Elk Grove</div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="c" href="tel:+19166869009">&#9742; Call</a>
+  <a class="e" href="#estimate">Request Service</a>
+</div>
+
+<script>
+(function () {
+  var SHOP_PHONE_SMS = "+19166869009";
+
+  // Hours table + structured data from HOURS CONFIG
+  var hours = window.HOURS || [];
+  var body = document.getElementById("hours-body");
+  if (body && hours.length) {
+    body.innerHTML = "";
+    hours.forEach(function (h) {
+      var tr = document.createElement("tr");
+      var a = document.createElement("td"), b = document.createElement("td");
+      a.textContent = h.day; b.textContent = h.text;
+      tr.appendChild(a); tr.appendChild(b); body.appendChild(tr);
+    });
+  }
+  var ld = document.getElementById("ldjson");
+  if (ld && hours.length) {
+    try {
+      var data = JSON.parse(ld.textContent);
+      data.openingHours = hours.filter(function (h) { return h.schema; }).map(function (h) { return h.schema; });
+      ld.textContent = JSON.stringify(data, null, 2);
+    } catch (e) {}
+  }
+
+  // Request form -> SMS to the shop with the fields filled in
+  var form = document.getElementById("request-form");
+  if (form) {
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var v = function (id) { return (document.getElementById(id).value || "").trim(); };
+      var lines = ["Service request from the website", "Name: " + v("f-name"), "Phone: " + v("f-phone")];
+      if (v("f-vehicle")) lines.push("Vehicle: " + v("f-vehicle"));
+      if (v("f-message")) lines.push("Message: " + v("f-message"));
+      var text = encodeURIComponent(lines.join("\n"));
+      // "?&body=" works on both iPhone and Android
+      var smsUrl = "sms:" + SHOP_PHONE_SMS + "?&body=" + text;
+
+      // ---- OPTIONAL HOOK: email or form service (e.g. Formspree, Netlify Forms) ----
+      // When the shop confirms an email or picks a form service, send the fields there too:
+      // fetch("FORM_SERVICE_URL", { method: "POST", body: new FormData(form) });
+      // ---------------------------------------------------------------------------
+
+      window.location.href = smsUrl;
+    });
+  }
+})();
+</script>
+</body>
+</html>
